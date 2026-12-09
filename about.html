@@ -19,6 +19,8 @@
         .plain-list .when { display: inline-block; min-width: 9.5em; color: rgb(161, 16, 127); }
         .about-intro { font-size: 17px; line-height: 1.7; max-width: 820px; }
         .section-title { margin: 30px 0 10px; font-weight: 600; }
+        .about-top { align-items: center; margin-left: 0; margin-right: 0; }
+        .about-photo img { width: 100%; max-width: 420px; border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); display: block; margin: 10px auto 20px; }
     </style>
 </head>
 
@@ -57,8 +59,10 @@
             <div class="container">
                 <div class="content">
 
-                    <p class="about-intro" style="font-size:20px;font-weight:600;">I train neural networks, AI teams, my fingers for hard boulders,
-                        and two young sons for life. I'm Asya.</p>
+                    <div class="row about-top">
+                        <div class="col-lg-7">
+                    <p class="about-intro" style="font-size:20px;font-weight:600;">I'm Asya. I train neural networks, AI teams, my fingers for hard boulders,
+                        and two young sons for life.</p>
                     <p class="about-intro">By day, I'm Head of AI at <strong>Moodify</strong>, where I lead the AI that digitizes, transforms
                         and creates fragrance formulas from olfactive data. Before that, I spent six years at <strong>Meero</strong>
                         building computer vision and generative models. For its real estate app, I led the <em>Magic Eraser</em> feature, which became the app's #1 feature and the key driver of
@@ -72,6 +76,11 @@
                         <a class="btn btn-info" target="_blank" href="https://scholar.google.com/citations?user=BazgBYcAAAAJ"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
                         <a class="btn btn-info" href="media.html"><i class="fas fa-microphone"></i> Talks &amp; press</a>
                     </p>
+                        </div>
+                        <div class="col-lg-5 about-photo">
+                            <img src="assets/img/asya_climbing.jpg" alt="Asya Grechka bouldering in Fontainebleau">
+                        </div>
+                    </div>
 
                     <h3 class="section-title">Experience</h3>
 
