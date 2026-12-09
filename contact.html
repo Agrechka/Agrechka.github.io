@@ -54,7 +54,12 @@
                     form or write me an email <a target="_blank" href="mailto:aagrechka@gmail.com"><i
                             class="fas fa-envelope"></i></a>
                 </p>
-                <form class="input-container" id="contact-form">
+                <form class="input-container" id="contact-form" method="POST"
+                    action="https://formsubmit.co/aagrechka@gmail.com">
+                    <input type="hidden" name="_subject" value="New message from your website">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_next" value="https://agrechka.github.io/contact.html?sent=1">
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
                     <div class="form-group"><label for="name">Name</label><input type="text" name="name" id="name"
                             class="form-control" required=""></div>
                     <div class="form-group"><label for="email">Email Address</label><input type="email" name="email"
@@ -66,8 +71,8 @@
                     </button>
                     <div style="display:none;" id="thankyou_message">
                         <h2>
-                            <em>Thanks!</em> Your email app should now be open with your message.
-                            Just hit send.
+                            <em>Thanks!</em> Your message has been sent.
+                            I'll get back to you soon.
                         </h2>
                     </div>
                 </form>
@@ -111,17 +116,9 @@
         </div>
     </div>
     <script>
-        document.getElementById('contact-form').addEventListener('submit', function (e) {
-            e.preventDefault();
-            var name = document.getElementById('name').value;
-            var email = document.getElementById('email').value;
-            var message = document.getElementById('message').value;
-            var subject = 'Website message from ' + name;
-            var body = message + '\n\n— ' + name + ' (' + email + ')';
-            window.location.href = 'mailto:aagrechka@gmail.com?subject=' +
-                encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        if (new URLSearchParams(window.location.search).get('sent') === '1') {
             document.getElementById('thankyou_message').style.display = 'block';
-        });
+        }
     </script>
 </body>
 
