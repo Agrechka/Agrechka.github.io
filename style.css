@@ -940,3 +940,25 @@ li span:hover:after {
     color: rgb(18, 132, 143); /* Change text color to red */
     font-weight: bold; /* Make the text bold on hover */
   }
+/* Monogram logo */
+#logo.logo-mono {
+    display: inline-flex !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px !important;
+    margin-top: 12px;
+    border: 2px solid #222 !important;
+    border-radius: 50%;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #222 !important;
+}
+.nav-logo a:hover #logo.logo-mono {
+    color: rgb(161, 16, 127) !important;
+    border-color: rgb(161, 16, 127) !important;
+}
+.nav-logo a, .nav-logo a:hover { text-decoration: none; }
