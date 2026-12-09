@@ -1,4 +1,4 @@
 # Welcome to my personal website
 
 
-[Webiste here](https://agrechka.github.io)
+[Website here](https://agrechka.github.io)

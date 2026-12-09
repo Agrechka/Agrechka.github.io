@@ -962,3 +962,10 @@ li span:hover:after {
     border-color: rgb(161, 16, 127) !important;
 }
 .nav-logo a, .nav-logo a:hover { text-decoration: none; }
+
+/* Mobile menu: readable dark links on a near-opaque white overlay */
+.menu-wrap .menu>div { background: rgba(255,255,255,0.97) !important; }
+.menu-wrap .menu ul { float: none !important; padding: 0 !important; }
+.menu-wrap .menu ul li a { color: #222 !important; font-weight: 500; }
+.menu-wrap .menu ul li a:hover { color: rgb(161, 16, 127) !important; }
+.menu-wrap .menu ul li span:before, .menu-wrap .menu ul li span:after { content: none !important; }
